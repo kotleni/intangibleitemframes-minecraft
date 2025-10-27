@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "xitemframes",
+  "version": "${version}",
+  "name": "IntangibleItemFrames",
+  "description": "",
+  "authors": [],
+  "contact": {},
+  "license": "All-Rights-Reserved",
+  "icon": "assets/xitemframes/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "kotleni.xitemframes.client.XitemframesClient"
+    ],
+    "main": [
+      "kotleni.xitemframes.Xitemframes"
+    ]
+  },
+  "mixins": [
+    "xitemframes.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}
